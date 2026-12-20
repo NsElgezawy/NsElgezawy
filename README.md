@@ -31,9 +31,7 @@
 | Project | Description | |
 |---|---|---|
 | **[AI News Intelligence System](https://github.com/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization)** | End-to-end NLP: news classification, fake-news detection, summarization, topic extraction<br>*Libraries: Transformers, PyTorch, Hugging Face* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization?style=social) |
-| **[VizionaryML](https://github.com/NsElgezawy/VizionaryML-)** | End-to-end data analysis & ML: cleaning, visualization, training, evaluation<br>*Libraries: Pandas, Scikit-Learn, Matplotlib* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/VizionaryML-?style=social) |
 | **[GoalNet-RL](https://github.com/NsElgezawy/GoalNet-RL)** | Multi-agent reinforcement learning in a custom football grid environment<br>*Libraries: PyTorch — DQN / Double DQN / Dueling DQN* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/GoalNet-RL?style=social) |
-| **[HealthCareManagementSystem](https://github.com/NsElgezawy/HealthCareManagementSystem)** | Healthcare management system<br>*Libraries: Python* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/HealthCareManagementSystem?style=social) |
 
 ## Tech Stack
 
