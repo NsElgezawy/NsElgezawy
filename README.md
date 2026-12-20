@@ -1,4 +1,8 @@
 <div align="center">
+<img src="./assets/banner.jpg" alt="Anas El-Gezawy — CV · NLP" width="100%" />
+</div>
+
+<div align="center">
 
 # Hi, I'm Anas El-Gezawy 👋
 
@@ -74,16 +78,30 @@
 
 **Also working with:** Hugging Face Transformers · LangChain · Streamlit · Gradio · MongoDB · SQLite · Power BI · Power Query
 
-<details>
-<summary><strong>📊 GitHub Stats</strong></summary>
-<br>
+## 📊 GitHub Stats
+
 <div align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=NsElgezawy&show_icons=true&hide_border=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsElgezawy&layout=compact&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=NsElgezawy&show_icons=true&bg_color=14102e&title_color=ff4d6d&icon_color=c77dff&text_color=ffffff&border_color=ff4d6d&ring_color=ff4d6d" alt="Anas's GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsElgezawy&layout=compact&bg_color=14102e&title_color=ff4d6d&text_color=ffffff&border_color=ff4d6d" alt="Most Used Languages" />
 <br>
-<img src="https://streak-stats.demolab.com/?user=NsElgezawy&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=NsElgezawy&theme=dark" alt="GitHub Streak" />
+<br>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NsElgezawy&days=28&theme=tokyo-night&hide_border=true" alt="Activity Graph — Last 28 Days" width="100%" />
 </div>
-</details>
+
+<div align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NsElgezawy/NsElgezawy/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NsElgezawy/NsElgezawy/output/github-contribution-grid-snake.svg" />
+<img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/NsElgezawy/NsElgezawy/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+<br>
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contributions Calendar" width="100%" />
+</div>
+
+<div align="center">
+<img src="./assets/midnight.gif" alt="Midnight" width="640" />
+</div>
 
 ---
 
