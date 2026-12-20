@@ -1,126 +1,92 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:1F6FEB,65:58A6FF,100:0D1117&height=220&section=header&text=ANAS%20EL-GEZAWY&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20ENGINEER%20%7C%20NEURAL%20SYSTEMS%20%7C%20AUTONOMOUS%20INTELLIGENCE&descAlignY=58&descSize=16&descColor=C9D6F2" width="100%"/>
+# Hi, I'm Anas El-Gezawy 👋
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&background=0D1117&center=true&vCenter=true&width=720&height=50&lines=AI+Engineer+%7C+Machine+Learning;Deep+Learning+%7C+Computer+Vision;NLP+%7C+Reinforcement+Learning;Building+Intelligent+Systems..." alt="Typing SVG" />
+**AI Engineer — NLP & Computer Vision** · Alexandria, Egypt 🇪🇬
 
-![Status](https://img.shields.io/badge/STATUS-ONLINE-58A6FF?style=for-the-badge&labelColor=0D1117&color=1F6FEB)
-![Profile Views](https://komarev.com/ghpvc/?username=NsElgezawy&label=PROFILE%20VIEWS&color=1F6FEB&style=for-the-badge&labelColor=0D1117)
+*I build AI systems that understand language, see the world, and ship as real products.*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=3&width=900" width="100%"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nselgezawy)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://nselgezawy.github.io/NS_Portfolio/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/anasmelgezawy)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/nselgezawy)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nselgezawy@gmail.com)
 
 </div>
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" width="380">
-</p>
+## About Me
+
+- 🎓 Data Science student at the **Faculty of Artificial Intelligence, Menoufia University** (Class of 2027)
+- 🔭 Currently building **QALAM** — a smart pen that writes with real ink on ordinary paper and digitizes handwriting over BLE (Seeed XIAO nRF52840 + IMU + FSR 402)
+- 🧠 Graduation research: **Knowledge Graphs & Graph Neural Networks**
+- 🛰️ Built land-type classification from Sentinel-2 satellite imagery (DEPI final project)
+- 💬 Ask me about NLP, dialogue systems, transformers, and computer vision pipelines
+
+## Featured Projects
+
+| Project | Description | |
+|---|---|---|
+| **[AI News Intelligence System](https://github.com/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization)** | End-to-end NLP: news classification, fake-news detection, summarization, topic extraction<br>*Libraries: Transformers, PyTorch, Hugging Face* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization?style=social) |
+| **[VizionaryML](https://github.com/NsElgezawy/VizionaryML-)** | End-to-end data analysis & ML: cleaning, visualization, training, evaluation<br>*Libraries: Pandas, Scikit-Learn, Matplotlib* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/VizionaryML-?style=social) |
+| **[GoalNet-RL](https://github.com/NsElgezawy/GoalNet-RL)** | Multi-agent reinforcement learning in a custom football grid environment<br>*Libraries: PyTorch — DQN / Double DQN / Dueling DQN* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/GoalNet-RL?style=social) |
+| **[HealthCareManagementSystem](https://github.com/NsElgezawy/HealthCareManagementSystem)** | Healthcare management system<br>*Libraries: Python* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/HealthCareManagementSystem?style=social) |
+
+## Tech Stack
+
+<div align="center">
+
+<kbd>
+<br>
+<strong>Programming Languages</strong>
+<br><br>
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+<br><br>
+</kbd>
+<kbd>
+<br>
+<strong>Data Science & AI</strong>
+<br><br>
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" />
+<br><br>
+</kbd>
+<kbd>
+<br>
+<strong>Tools & Platforms</strong>
+<br><br>
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+<br><br>
+</kbd>
+
+</div>
+
+**Also working with:** Hugging Face Transformers · LangChain · Streamlit · Gradio · MongoDB · SQLite · Power BI · Power Query
+
+<details>
+<summary><strong>📊 GitHub Stats</strong></summary>
+<br>
+<div align="center">
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=NsElgezawy&show_icons=true&hide_border=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsElgezawy&layout=compact&hide_border=true" />
+<br>
+<img src="https://streak-stats.demolab.com/?user=NsElgezawy&hide_border=true" />
+</div>
+</details>
 
 ---
 
-### `// 01 — ABOUT_ME`
-
-I'm **Anas Mohamed El-Gezawy**, an AI Engineer focused on Machine Learning, Deep Learning, Computer Vision, and NLP. I enjoy turning research into working, real-world systems — from explainable AI to autonomous decision-making models. Currently exploring Knowledge Graphs and Graph Neural Networks for my graduation research.
-
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1F6FEB,100:0D1117&height=2&width=900" width="100%"/>
-</div>
-
-### `// 02 — CONNECT`
-
-<p align="center">
-<a href="mailto:nselgezawy@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" /></a>
-<a href="https://nselgezawy.github.io/NS_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF" /></a>
-<a href="https://drive.google.com/file/d/1-YzbsxOEBA_bT5hz1xzT-L5XihCu6NW1/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-0D1117?style=for-the-badge&logo=googledrive&logoColor=58A6FF" /></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/NsElgezawy"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" /></a>
-<a href="https://linkedin.com/in/NsElgezawy"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
-<a href="https://kaggle.com/anasmelgezawy"><img src="https://img.shields.io/badge/Kaggle-0D1117?style=for-the-badge&logo=kaggle&logoColor=58A6FF" /></a>
-</p>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1F6FEB,100:0D1117&height=2&width=900" width="100%"/>
-</div>
-
-### `// 03 — TECH_STACK`
-
-**Languages**
-
-<p align="center">
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=58A6FF" />
-</p>
-
-**AI / Machine Learning / Deep Learning**
-
-<p align="center">
-<img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Keras-0D1117?style=for-the-badge&logo=keras&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Scikit_Learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=58A6FF" />
-</p>
-
-**Data & Analysis**
-
-<p align="center">
-<img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge&logo=plotly&logoColor=58A6FF" />
-</p>
-
-**Tools & Platforms**
-
-<p align="center">
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Azure-0D1117?style=for-the-badge&logo=microsoftazure&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/Gradio-0D1117?style=for-the-badge&logo=gradio&logoColor=58A6FF" />
-</p>
-
-**Databases**
-
-<p align="center">
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=58A6FF" />
-</p>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1F6FEB,100:0D1117&height=2&width=900" width="100%"/>
-</div>
-
-### `// 04 — SYSTEM_METRICS`
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=NsElgezawy&show_icons=true&hide_border=true&border_radius=18&title_color=58A6FF&icon_color=58A6FF&text_color=C9D6F2&bg_color=0D1117" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NsElgezawy&hide_border=true&border_radius=18&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D6F2&currStreakNum=C9D6F2&sideNums=C9D6F2&dates=8B98B8" width="48%" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsElgezawy&layout=compact&hide_border=true&border_radius=18&title_color=58A6FF&text_color=C9D6F2&bg_color=0D1117" width="48%" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NsElgezawy&theme=react-dark&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=1F6FEB" width="98%" />
-</p>
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=NsElgezawy&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" />
-</p>
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:1F6FEB,65:58A6FF,100:0D1117&height=100&section=footer)
-
+📫 <strong>nselgezawy@gmail.com</strong> — open to AI internships, research collaboration, and interesting problems.
 </div>
