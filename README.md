@@ -85,8 +85,6 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NsElgezawy&layout=compact&bg_color=14102e&title_color=ff4d6d&text_color=ffffff&border_color=ff4d6d" alt="Most Used Languages" />
 <br>
 <img src="https://streak-stats.demolab.com/?user=NsElgezawy&theme=dark" alt="GitHub Streak" />
-<br>
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NsElgezawy&days=28&theme=tokyo-night&hide_border=true" alt="Activity Graph — Last 28 Days" width="100%" />
 </div>
 
 <div align="center">
