@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/banner.jpg" alt="Anas El-Gezawy — CV · NLP" width="100%" />
+<img src="./assets/midnight.gif" alt="Midnight" width="100%" />
 </div>
 
 <div align="center">
@@ -97,10 +97,6 @@
 </picture>
 <br>
 <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contributions Calendar" width="100%" />
-</div>
-
-<div align="center">
-<img src="./assets/midnight.gif" alt="Midnight" width="640" />
 </div>
 
 ---
