@@ -32,6 +32,9 @@
 |---|---|---|
 | **[AI News Intelligence System](https://github.com/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization)** | End-to-end NLP: news classification, fake-news detection, summarization, topic extraction<br>*Libraries: Transformers, PyTorch, Hugging Face* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/AI-News-Intelligence-System-for-Classification-Fake-News-Detection-and-Summarization?style=social) |
 | **[GoalNet-RL](https://github.com/NsElgezawy/GoalNet-RL)** | Multi-agent reinforcement learning in a custom football grid environment<br>*Libraries: PyTorch — DQN / Double DQN / Dueling DQN* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/GoalNet-RL?style=social) |
+| **[Arabic ClaimGraph](https://github.com/NsElgezawy/Arabic-ClaimGraph)** | Arabic claim graph pipeline — preprocessing complete, 66/66 checks *(in progress)*<br>*Focus: NLP, knowledge graphs* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/Arabic-ClaimGraph?style=social) |
+| **[Smart Customer Support — Multi-Agent](https://github.com/NsElgezawy/Smart-Customer-Support-Multi-Agent)** | Five-agent customer-support pipeline with RAG retrieval *(in progress)*<br>*Libraries: FAISS, RAG* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/Smart-Customer-Support-Multi-Agent?style=social) |
+| **[PCB Defect Detection CV](https://github.com/NsElgezawy/PCB-Defect-Detection-CV)** | PCB defect detection — SURF + morphology + CNN, 96.08% detection F1 @ IoU 0.30 (validation)<br>*Methods: SURF, morphology, CNN* | ![Stars](https://img.shields.io/github/stars/NsElgezawy/PCB-Defect-Detection-CV?style=social) |
 
 ## Tech Stack
 
